@@ -35,7 +35,7 @@ Users enter information as question-and-answer pairs, which are saved as flashca
 ### 1. Clone the repository
 
 ```bash
-git clone [https://github.com/vinayakchoudhary/smart-flash-cards.git](https://github.com/vinayakchoudhary/smart-flash-cards.git)
+git clone https://github.com/vinayakchoudhary/smart-flash-cards.git
 cd smart-flash-cards
 ```
 

@@ -36,7 +36,7 @@ Users enter information as question-and-answer pairs, which are saved as flashca
 
 ```bash
 git clone [https://github.com/vinayakchoudhary/smart-flash-cards.git](https://github.com/vinayakchoudhary/smart-flash-cards.git)
-cd project-name
+cd smart-flash-cards
 ```
 
 ### 2. Create and activate a virtual environment
@@ -69,8 +69,6 @@ Initialize the database from `schema.sql`
 sqlite3 database.db < schema.sql
 ```
 
-*(Note: If you use a Python setup script like `init_db.py` instead, run `python3 init_db.py`.)*
-
 ### 5. Run the application
 
 With the virtual environment activated, start the Flask server:
@@ -91,5 +89,5 @@ smart-flash-cards/
 ├── requirements.txt
 ├── static/
 ├── templates/
-├── README.md
+└── README.md
 ```

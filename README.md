@@ -1,4 +1,4 @@
-# Project Name
+# Smart Flash Cards
 
 #### Video Demo: <https://youtu.be/wE-U1O93I5I>
 
